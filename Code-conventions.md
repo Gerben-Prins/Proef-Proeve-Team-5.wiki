@@ -3,9 +3,9 @@
 ## Variables
 | type       | convention |
 | ---------- | ---------- |
-| private    |            |
-| public     |            |
-| protected  |            |
+| private    | Pascalcase and the varaible always starts with an underscore. Example: _speedValue|
+| public     | Camelcase. Example: MyVariable|
+| protected  | Between words you need to use **_**. Example: my_protected_variable|      
 
 ## Classes & structs
 | type       | convention |
