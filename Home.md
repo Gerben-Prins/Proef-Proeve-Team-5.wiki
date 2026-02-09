@@ -1,5 +1,6 @@
 - [Backlog & planning](Trello link)
 - [Pipeline](Pipeline page link)
+- [Scrum conventions](Link naar Scrum page)
 - [Version control](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/Version-control)
   - [Github desktop](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/Github-desktop)
 - [Styleguide](Styleguide page link)
