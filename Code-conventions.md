@@ -1,4 +1,4 @@
-# Our code conections
+# Our code conventions
 
 ## Variables
 | type       | convention |
