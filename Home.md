@@ -1,4 +1,4 @@
-- [Backlog & planning](Trello link)
+- [Backlog & planning](https://trello.com/b/qtiB9ZBo/proef-proeve-team-5)
 - [Pipeline](Pipeline page link)
 - [Scrum conventions](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/Scrum-conventions)
   - [Stand-Ups & Stand-Downs](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/Stand%E2%80%90ups-&-Stand%E2%80%90downs)
