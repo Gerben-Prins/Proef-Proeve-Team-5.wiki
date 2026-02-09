@@ -2,7 +2,7 @@ For this project we will use the SCRUM work process. This will include: stand-up
 
 ## Stand-ups & Stand-downs
 
-Every day we do a stand-up and a stand-down and write everything in the [Stand-ups & Stand-downs](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/Scrum-conventions)
+Every day we do a stand-up and a stand-down and write everything in the [Stand-ups & Stand-downs](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/Stand%E2%80%90ups-&-Stand%E2%80%90downs)
 
 In the stand-up we will talk with the team about three topics, what did you work on last time, what are you going to work on today and do you need someones help or do you have questions.
 
