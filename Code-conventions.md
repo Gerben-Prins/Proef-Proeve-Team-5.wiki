@@ -4,9 +4,9 @@ Within this page we write our code convention to make sure that the code is clea
 ## Variables
 | type       | convention |
 | ---------- | ---------- |
-| private    | Camelcase and the varaible always starts with an underscore. Example: _speedValue|
-| public     | Pascalcase. Example: MyVariable|
-| protected  | Between words you need to use `_`. Example: my_protected_variable|      
+| Private    | Camelcase and the varaible always starts with an underscore. Example: _speedValue|
+| Public     | Pascalcase. Example: MyVariable|
+| Protected  | Between words you need to use `_`. Example: my_protected_variable|      
 
 ## Classes & structs
 | type       | convention |
