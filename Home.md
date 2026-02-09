@@ -5,5 +5,5 @@
 - [Version control](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/Version-control)
   - [Github desktop](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/Github-desktop)
 - [Styleguide](Styleguide page link)
-- [Code conventions](Code conventions page link)
+- [Code conventions](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/Code-conventions)
 - [Code documentation](Code documentation page link)
