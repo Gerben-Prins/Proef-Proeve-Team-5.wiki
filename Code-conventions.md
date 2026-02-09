@@ -16,4 +16,4 @@
 ## Events
 | type       | convention |
 | ---------- | ---------- |
-| Any        | CamelCase and always start with On. Example: OnEvent()|
+| Any        | Camelcase and always start with On. Example: OnEvent()|
