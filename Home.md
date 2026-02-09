@@ -4,6 +4,6 @@
   - [Stand-Ups & Stand-Downs](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/Stand%E2%80%90ups-&-Stand%E2%80%90downs)
 - [Version control](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/Version-control)
   - [Github desktop](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/Github-desktop)
-- [Styleguide](Styleguide page link)
+- [Styleguide](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/StyleGuide)
 - [Code conventions](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/Code-conventions)
 - [Code documentation](Code documentation page link)
