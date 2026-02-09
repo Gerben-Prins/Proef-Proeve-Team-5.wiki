@@ -8,4 +8,8 @@ In the stand-up we will talk with the team about three topics, what did you do l
 
 For the stand-down you can show the team what you worked on today. This can be but not limited to a mechanic, some character or a shader;
 
+## Userstories
+
+We use Trollo for our planning. Within this Trello we make userstories. 
+
 
