@@ -1,5 +1,8 @@
 # Our code conections
 
-test | test2 
------------
-aa | aaa
+## Variables
+| type       | convention |
+| ---------- | ---------- |
+| private    |            |
+| public     |            |
+| protected  |            |
