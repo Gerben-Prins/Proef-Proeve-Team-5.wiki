@@ -6,3 +6,9 @@
 | private    |            |
 | public     |            |
 | protected  |            |
+
+## Classes & structs
+| type       | convention |
+| ---------- | ---------- |
+| Classes    |            |
+| Structs    |            |
