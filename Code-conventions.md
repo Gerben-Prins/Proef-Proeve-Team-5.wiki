@@ -1,5 +1,5 @@
-# Our code conventions
-Within this page we write our 
+code conventions
+Within this page we write our code convention to make sure that the code is clean and readable.
 
 ## Variables
 | type       | convention |
@@ -24,6 +24,11 @@ Within this page we write our
 Scopes are defined by using the [Allman brace](https://en.wikipedia.org/wiki/Indentation_style#Allman_style). If a scope only has one line we don't use the brace, but we put the line of code after the scope.
 
 Normal scope with allman brace:
+
+#### Example:
+```cs
+test()
+```
 
 Scope without the allman brace:
 
