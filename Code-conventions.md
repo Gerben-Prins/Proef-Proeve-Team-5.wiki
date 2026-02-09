@@ -27,8 +27,16 @@ Normal scope with allman brace:
 
 #### Example:
 ```cs
-test()
+If(true)
+{
+   Var newVariable = oldVariable;
+   DoSomething(newVariable);
+}
 ```
 
 Scope without the allman brace:
 
+#### Example:
+```cs
+If(true) DoSomethingElse();
+```
