@@ -11,3 +11,10 @@ To begin working inside Github desktop you need to clone a repository.
 <img width="901" height="473" alt="image" src="https://github.com/user-attachments/assets/6cab618b-1989-4209-9cd6-b8d40b9d7ea3" />
 
 2. Now you have the link to the Github repository and you are ready to clone it trhough the Github desktop app. Open the app on the left top side you would see the `current repository.` When you click on this you see an `add` button. Click on that as well and then select `clone repository` use the URL that you copied from the Github website and select the folder you want to use.
+
+<img width="521" height="491" alt="image" src="https://github.com/user-attachments/assets/f1a9f3d4-141b-42ee-a53e-bcf8fbddd7aa" />
+
+<img width="630" height="372" alt="image" src="https://github.com/user-attachments/assets/67acae6e-39b8-4630-bfaa-7d15361f3077" />
+
+### How to use Github desktop
+Now that you have everything set up you can use Github desktop. You can now commit, push, see changes you made, merge and make and change branches.
