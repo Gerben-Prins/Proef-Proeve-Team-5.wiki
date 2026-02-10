@@ -8,4 +8,6 @@ Github desktop is a program that will make it easier to work with Git. In Github
 ## Cloning the repository
 To begin working inside Github desktop you need to clone a repository.
 1. First step is to copy the URL from the github repository.
-<img width="600" height="436" alt="CopyGithubRepositoryURL" src="https://github.com/user-attachments/assets/63fe2fce-3904-4609-83ba-b1f9e020c0b9" />
+<img width="901" height="473" alt="image" src="https://github.com/user-attachments/assets/6cab618b-1989-4209-9cd6-b8d40b9d7ea3" />
+
+2. Now you have the link to the Github repository and you are ready to clone it trhough the Github desktop app. Open the app on the left top side you would see the `current repository.` When you click on this you see an `add` button. Click on that as well and then select `clone repository` use the URL that you copied from the Github website and select the folder you want to use.
