@@ -27,12 +27,21 @@ When you make changes you will see this in the app. When you want to commit you 
 #### Push
 If you commit your changes you can now push it to the branch you are on. NOTE: check the branch before you push, because try not to make any changes on the Dev branch directly.
 
-#### branches
+#### Branches
 You always work on a feature branch. To make a new branch you need to go to the top and click on `Branch.` When you create a new branch always make the branch based of the Dev branch. This will always be the working branch without to many bugs. Give the branch a good name. For example feature/Implementing character model.
 
 <img width="761" height="622" alt="image" src="https://github.com/user-attachments/assets/bf992ca8-bb40-4566-929e-3b30ace0cef0" />
 
 <img width="497" height="543" alt="image" src="https://github.com/user-attachments/assets/e99664f6-ee71-43e9-874c-a78593fc14f9" />
 
+#### Merging
+For merging always try to have a developer with tyou for if it goes wrong. When you want to merge a branch always first merge the dev into you current branch. You do this bij clicking on Branch on the top of the app and press `Update from Dev.` This will merge the two branches, however if something is wrong or breaks you can fix it on your current branch. By doing it like this the Dev branch will never break. 
 
+If there are problems or you get an error. This is mosly commond by scene merging, assets or even scripts. If you don't understand what is going wrong ask someone from the team for help.
+
+If everything is completely ready, create a pull request. 
+
+<img width="387" height="580" alt="image" src="https://github.com/user-attachments/assets/ef8de095-1d8b-435f-9cab-84869119ea68" />
+
+ 
    
