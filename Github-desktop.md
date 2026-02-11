@@ -28,5 +28,11 @@ When you make changes you will see this in the app. When you want to commit you 
 If you commit your changes you can now push it to the branch you are on. NOTE: check the branch before you push, because try not to make changes on the Dev branch.
 
 #### branches
-You always work on a feature branch. To make a new branch 
+You always work on a feature branch. To make a new branch you need to go to the top and click on `Branch.` When you create a new branch always make the branch based of the Dev branch. This will always be the working branch without to many bugs. Give the branch a good name. For example feature/Implementing character model.
+
+<img width="761" height="622" alt="image" src="https://github.com/user-attachments/assets/bf992ca8-bb40-4566-929e-3b30ace0cef0" />
+
+<img width="497" height="543" alt="image" src="https://github.com/user-attachments/assets/e99664f6-ee71-43e9-874c-a78593fc14f9" />
+
+
    
