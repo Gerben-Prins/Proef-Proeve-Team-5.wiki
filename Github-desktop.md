@@ -25,5 +25,8 @@ When you make changes you will see this in the app. When you want to commit you 
 <img width="293" height="257" alt="image" src="https://github.com/user-attachments/assets/e29cf327-c1fd-4b9b-8c73-4444dc903824" />
 
 #### Push
-If you commit your changes you can now push it to the branch you are on. NOTE: check the branch 
+If you commit your changes you can now push it to the branch you are on. NOTE: check the branch before you push, because try not to make changes on the Dev branch.
+
+#### branches
+You always work on a feature branch. To make a new branch 
    
