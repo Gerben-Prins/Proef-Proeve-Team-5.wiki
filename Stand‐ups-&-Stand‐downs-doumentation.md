@@ -1,5 +1,5 @@
 ### 11/12/2026
-| Name       | Documentation |
+| Name       | Stand-up Documentation |
 | ---------- | ---------- |
 | Mike   | Going to plan some tasks and making some documentation on the Github wiki for how to use Github desktop |
 | Jonas   | Going to make aplanning with the devs and doing some research for the walking with Gerben |
