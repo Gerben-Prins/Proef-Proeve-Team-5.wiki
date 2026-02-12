@@ -14,7 +14,7 @@
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
-| Mike   | Made the InputHandler work and made a PR |
+| Mike   | Made the InputHandler work and made a PR for it |
 | Jonas   | Researched 3d calculations for the player movement, so the player can move along the planet |
 | Gerben   | Made sure we could build to phone so we don't have to figure it out later |
 | Keith   | Made the basic phone UI and made it work |
