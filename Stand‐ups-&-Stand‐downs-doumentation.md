@@ -1,3 +1,5 @@
+<details>
+  <summary>Uitklappen</summary>
 ### 11/12/2026
 | Name       | Stand-up Documentation |
 | ---------- | ---------- |
@@ -20,7 +22,4 @@
 | Nica   | Created environment concept art also put it in Discord |
 | Raphael   | Made the concept art for the oxygen and placed it on Discord to let us vote what concept we like. Also worked on the water shader almost finished |
 | Joshua   | Created some concept art for the planets. Also made a model of the spaceship. |
-
-<details>
-test
 </details>
