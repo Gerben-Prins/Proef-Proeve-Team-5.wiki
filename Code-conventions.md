@@ -13,6 +13,7 @@ Within this page we write our code convention to make sure that the code is clea
 | type       | convention |
 | ---------- | ---------- |
 | Classes    | It has to say what the class is doing. So not random names, but names like InputHandler, Timer or Checkpoint system|
+| Base classes | When you want to create a class that acts als the base class for inheritance the class always have to start with the word `Base`. Also the class always have to be abstract as we never want a base class instantiated in the scene.| 
 | Structs    | Structs use the same rules as classes|
 
 ## Events
