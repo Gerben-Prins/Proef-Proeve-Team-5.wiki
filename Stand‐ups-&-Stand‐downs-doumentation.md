@@ -1,5 +1,5 @@
 <details>
-  <summary11/12/2026</summary>
+  <summary>11/12/2026</summary>
 
 | Name       | Stand-up Documentation |
 | ---------- | ---------- |
