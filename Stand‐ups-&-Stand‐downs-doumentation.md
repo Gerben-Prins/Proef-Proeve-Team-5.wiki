@@ -1,5 +1,6 @@
 <details>
-  <summary>### 11/12/2026</summary>
+  <summary11/12/2026</summary>
+
 | Name       | Stand-up Documentation |
 | ---------- | ---------- |
 | Mike   | Going to plan some tasks and making some documentation on the Github wiki for how to use Github desktop |
